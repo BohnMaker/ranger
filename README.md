@@ -3,7 +3,7 @@
   <p align="center">我的 Ranger 配置文件 —— 面向 Colemak 键位的经典终端文件管理器</p>
 </p>
 
-> 如果你更看重**速度**与现代化的插件生态，可以看看我的另一个配置仓库：[Yazi 配置](https://github.com/BohnChen/yazi)。
+> 如果你更看重**速度**与现代化的插件生态，可以看看我的另一个配置仓库：[Yazi 配置](https://github.com/BohnMaker/yazi)。
 
 [Ranger](https://github.com/ranger/ranger) 是一款用 Python 编写的经典终端文件管理器，生态成熟、可扩展性强、配置简单透明，是我在 macOS 上稳定可靠的主力工具。
 
@@ -51,7 +51,7 @@ brew install highlight w3m ffmpegthumbnailer poppler
 ### 2. 获取本配置
 
 ```bash
-git clone https://github.com/BohnChen/ranger.git ~/.config/ranger
+git clone https://github.com/BohnMaker/ranger.git ~/.config/ranger
 ```
 
 ---
